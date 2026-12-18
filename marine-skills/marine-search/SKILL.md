@@ -1,5 +1,5 @@
 ---
-name: offshore-marine-research
+name: marine-search
 description: Search, verify and summarize marine and offshore oil and gas information for a marine specialist working on offshore fields, such as ADNOC Offshore. Covers IMO conventions, class society rules, ISO and API standards, UAE regulatory requirements, vessel and subsea operations, met-ocean data, and vendor options. Use when asked to search for, compare, check or summarize standards, regulations, technical references, vessel or equipment options, or field-related technical background before a decision or a plan.
 ---
 

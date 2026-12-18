@@ -1,6 +1,6 @@
 ---
-name: offshore-marine-dev-plan
-description: Create a professional development plan for marine works on offshore oil and gas fields, such as ADNOC Offshore projects. Covers vessel campaigns, subsea installation, mooring, pipelay, marine logistics, weather windows, marine warranty survey, HSE and decommissioning. Use when asked to prepare a development plan, marine work plan, project plan, implementation strategy or risk plan for offshore field work. Run offshore-marine-research first to verify the technical basis.
+name: marine-project-plan
+description: Create a professional development plan for marine works on offshore oil and gas fields, such as ADNOC Offshore projects. Covers vessel campaigns, subsea installation, mooring, pipelay, marine logistics, weather windows, marine warranty survey, HSE and decommissioning. Use when asked to prepare a development plan, marine work plan, project plan, implementation strategy or risk plan for offshore field work. Run marine-search first to verify the technical basis.
 ---
 
 # Offshore Marine Development Plan
@@ -11,7 +11,7 @@ Turn verified marine and offshore information and project inputs into a manageme
 
 ## Prerequisites
 
-- Use **offshore-marine-research** to verify the technical basis (standards, regulations, class requirements, vessel options).
+- Use **marine-search** to verify the technical basis (standards, regulations, class requirements, vessel options).
 - Confirm the project inputs below. Missing inputs must be listed as gaps. Do not assume them.
 
 ## Required project inputs
@@ -47,7 +47,7 @@ Measurable outcomes (for example: installation completed within an agreed weathe
 Verified status of the project, documents available, documents missing, and key assumptions. Separate facts from assumptions.
 
 ### 5. Project Requirements
-Technical, regulatory, class, client, HSE and commercial requirements. Each requirement cites its source (see offshore-marine-research).
+Technical, regulatory, class, client, HSE and commercial requirements. Each requirement cites its source (see marine-search).
 
 ### 6. Work Breakdown Structure
 Typical marine work packages (adapt to the project):
